@@ -8,7 +8,7 @@ body:
   hash: sha256:9c86a9ba7a1e56ed869cf3f91dc9827446e2d49a24d7db2d35caea8bcfd8b6d7
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 百愚斯禪師語錄卷第八, id: KR6q0498_J_008-juan-start, juan_n: 008, jhead: 百愚斯禪師語錄卷第八}
-  - {type: 其他, offset: 26, content: 住越州雲門顯聖寺語錄一, id: KR6q0498_J_008-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 26, content: 住越州雲門顯聖寺語錄一, id: KR6q0498_J_008-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 7662, content: 百愚斯禪師語錄卷第八, id: KR6q0498_J_008-juan-end, juan_n: 008, jhead: 百愚斯禪師語錄卷第八}
 metadata:
   title: 百愚禪師語錄
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB359.xml
     old_id: J36nB359
-hash: sha256:537c272449ecd9a4931374358313a7846bae4262adc0e43965f3329de6900b41
+hash: sha256:18b69ccfb6cc5e3300c7b5dc671e1bd319864ffe1df4dd1e13375b8a7c6438df

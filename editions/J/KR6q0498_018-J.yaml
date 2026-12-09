@@ -8,52 +8,52 @@ body:
   hash: sha256:e529d6ddf0dfbc83cae682f91c862e73af70f17a2f6ae6284338e46f345254d1
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 百愚斯禪師語錄卷第十八, id: KR6q0498_J_018-juan-start, juan_n: 018, jhead: 百愚斯禪師語錄卷第十八}
-  - {type: 其他, offset: 26, content: 機緣, id: KR6q0498_J_018-mulu-1, level: '1'}
-  - {type: 其他, offset: 1387, content: 問荅, id: KR6q0498_J_018-mulu-2, level: '1'}
-  - {type: 其他, offset: 2129, content: 垂問, id: KR6q0498_J_018-mulu-3, level: '1'}
-  - {type: 其他, offset: 2408, content: 垂代, id: KR6q0498_J_018-mulu-4, level: '1'}
-  - {type: 其他, offset: 2719, content: 法語, id: KR6q0498_J_018-mulu-5, level: '1'}
-  - {type: 其他, offset: 2721, content: 示景純張居士, id: KR6q0498_J_018-mulu-6, level: '2'}
-  - {type: 其他, offset: 3017, content: 示蘊空知客, id: KR6q0498_J_018-mulu-7, level: '2'}
-  - {type: 其他, offset: 3134, content: 示闇然禪人, id: KR6q0498_J_018-mulu-8, level: '2'}
-  - {type: 其他, offset: 3265, content: 示默符書記, id: KR6q0498_J_018-mulu-9, level: '2'}
-  - {type: 其他, offset: 3298, content: 示悟如闍黎, id: KR6q0498_J_018-mulu-10, level: '2'}
-  - {type: 其他, offset: 3331, content: 示大休禪人, id: KR6q0498_J_018-mulu-11, level: '2'}
-  - {type: 其他, offset: 3364, content: 示錢君求醫士, id: KR6q0498_J_018-mulu-12, level: '2'}
-  - {type: 其他, offset: 3398, content: 示古言知藏, id: KR6q0498_J_018-mulu-13, level: '2'}
-  - {type: 其他, offset: 3431, content: 示子菴書記, id: KR6q0498_J_018-mulu-14, level: '2'}
-  - {type: 其他, offset: 3464, content: 示杲目禪人, id: KR6q0498_J_018-mulu-15, level: '2'}
-  - {type: 其他, offset: 3497, content: 送獨立書記之楚, id: KR6q0498_J_018-mulu-16, level: '2'}
-  - {type: 其他, offset: 3616, content: 題讚, id: KR6q0498_J_018-mulu-17, level: '1'}
-  - {type: 其他, offset: 3618, content: 釋迦佛, id: KR6q0498_J_018-mulu-18, level: '2'}
-  - {type: 其他, offset: 3681, content: 雪山像, id: KR6q0498_J_018-mulu-19, level: '2'}
-  - {type: 其他, offset: 3712, content: 觀音大士, id: KR6q0498_J_018-mulu-20, level: '2'}
-  - {type: 其他, offset: 3892, content: 木理觀音, id: KR6q0498_J_018-mulu-21, level: '2'}
-  - {type: 其他, offset: 4017, content: 魚籃觀音, id: KR6q0498_J_018-mulu-22, level: '2'}
-  - {type: 其他, offset: 4115, content: 普賢大士, id: KR6q0498_J_018-mulu-23, level: '2'}
-  - {type: 其他, offset: 4147, content: 達磨, id: KR6q0498_J_018-mulu-24, level: '2'}
-  - {type: 其他, offset: 4187, content: 寒山拾得, id: KR6q0498_J_018-mulu-25, level: '2'}
-  - {type: 其他, offset: 4243, content: 羅漢, id: KR6q0498_J_018-mulu-26, level: '2'}
-  - {type: 其他, offset: 4505, content: 觀音經塔, id: KR6q0498_J_018-mulu-27, level: '2'}
-  - {type: 其他, offset: 4529, content: 金剛經塔, id: KR6q0498_J_018-mulu-28, level: '2'}
-  - {type: 其他, offset: 4553, content: 梵網經, id: KR6q0498_J_018-mulu-29, level: '2'}
-  - {type: 其他, offset: 4661, content: 雲門湛老和尚, id: KR6q0498_J_018-mulu-30, level: '2'}
-  - {type: 其他, offset: 4755, content: 弁山瑞老和尚, id: KR6q0498_J_018-mulu-31, level: '2'}
-  - {type: 其他, offset: 4986, content: 蓮池大師, id: KR6q0498_J_018-mulu-32, level: '2'}
-  - {type: 其他, offset: 5022, content: 聞谷大師, id: KR6q0498_J_018-mulu-33, level: '2'}
-  - {type: 其他, offset: 5057, content: 茂林和尚, id: KR6q0498_J_018-mulu-34, level: '2'}
-  - {type: 其他, offset: 5092, content: 三昧律師, id: KR6q0498_J_018-mulu-35, level: '2'}
-  - {type: 其他, offset: 5124, content: 道明律師, id: KR6q0498_J_018-mulu-36, level: '2'}
-  - {type: 其他, offset: 5168, content: 若菴律師, id: KR6q0498_J_018-mulu-37, level: '2'}
-  - {type: 其他, offset: 5207, content: 見月律師, id: KR6q0498_J_018-mulu-38, level: '2'}
-  - {type: 其他, offset: 5239, content: 洞山孤崖和尚, id: KR6q0498_J_018-mulu-39, level: '2'}
-  - {type: 其他, offset: 5321, content: 衍慶石鼓和尚, id: KR6q0498_J_018-mulu-40, level: '2'}
-  - {type: 其他, offset: 5402, content: 金仙蕃光和尚, id: KR6q0498_J_018-mulu-41, level: '2'}
-  - {type: 其他, offset: 5452, content: 大休法姪, id: KR6q0498_J_018-mulu-42, level: '2'}
-  - {type: 其他, offset: 5484, content: 道珍闍黎, id: KR6q0498_J_018-mulu-43, level: '2'}
-  - {type: 其他, offset: 5516, content: 半壑上座, id: KR6q0498_J_018-mulu-44, level: '2'}
-  - {type: 其他, offset: 5560, content: 廓凡耆德, id: KR6q0498_J_018-mulu-45, level: '2'}
-  - {type: 其他, offset: 5640, content: 自題, id: KR6q0498_J_018-mulu-46, level: '2'}
+  - {type: 'cbeta:mulu', offset: 26, content: 機緣, id: KR6q0498_J_018-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1387, content: 問荅, id: KR6q0498_J_018-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2129, content: 垂問, id: KR6q0498_J_018-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2408, content: 垂代, id: KR6q0498_J_018-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2719, content: 法語, id: KR6q0498_J_018-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2721, content: 示景純張居士, id: KR6q0498_J_018-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3017, content: 示蘊空知客, id: KR6q0498_J_018-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3134, content: 示闇然禪人, id: KR6q0498_J_018-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3265, content: 示默符書記, id: KR6q0498_J_018-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3298, content: 示悟如闍黎, id: KR6q0498_J_018-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3331, content: 示大休禪人, id: KR6q0498_J_018-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3364, content: 示錢君求醫士, id: KR6q0498_J_018-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3398, content: 示古言知藏, id: KR6q0498_J_018-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3431, content: 示子菴書記, id: KR6q0498_J_018-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3464, content: 示杲目禪人, id: KR6q0498_J_018-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3497, content: 送獨立書記之楚, id: KR6q0498_J_018-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3616, content: 題讚, id: KR6q0498_J_018-mulu-17, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3618, content: 釋迦佛, id: KR6q0498_J_018-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3681, content: 雪山像, id: KR6q0498_J_018-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3712, content: 觀音大士, id: KR6q0498_J_018-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3892, content: 木理觀音, id: KR6q0498_J_018-mulu-21, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4017, content: 魚籃觀音, id: KR6q0498_J_018-mulu-22, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4115, content: 普賢大士, id: KR6q0498_J_018-mulu-23, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4147, content: 達磨, id: KR6q0498_J_018-mulu-24, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4187, content: 寒山拾得, id: KR6q0498_J_018-mulu-25, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4243, content: 羅漢, id: KR6q0498_J_018-mulu-26, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4505, content: 觀音經塔, id: KR6q0498_J_018-mulu-27, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4529, content: 金剛經塔, id: KR6q0498_J_018-mulu-28, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4553, content: 梵網經, id: KR6q0498_J_018-mulu-29, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4661, content: 雲門湛老和尚, id: KR6q0498_J_018-mulu-30, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4755, content: 弁山瑞老和尚, id: KR6q0498_J_018-mulu-31, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4986, content: 蓮池大師, id: KR6q0498_J_018-mulu-32, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5022, content: 聞谷大師, id: KR6q0498_J_018-mulu-33, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5057, content: 茂林和尚, id: KR6q0498_J_018-mulu-34, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5092, content: 三昧律師, id: KR6q0498_J_018-mulu-35, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5124, content: 道明律師, id: KR6q0498_J_018-mulu-36, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5168, content: 若菴律師, id: KR6q0498_J_018-mulu-37, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5207, content: 見月律師, id: KR6q0498_J_018-mulu-38, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5239, content: 洞山孤崖和尚, id: KR6q0498_J_018-mulu-39, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5321, content: 衍慶石鼓和尚, id: KR6q0498_J_018-mulu-40, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5402, content: 金仙蕃光和尚, id: KR6q0498_J_018-mulu-41, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5452, content: 大休法姪, id: KR6q0498_J_018-mulu-42, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5484, content: 道珍闍黎, id: KR6q0498_J_018-mulu-43, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5516, content: 半壑上座, id: KR6q0498_J_018-mulu-44, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5560, content: 廓凡耆德, id: KR6q0498_J_018-mulu-45, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5640, content: 自題, id: KR6q0498_J_018-mulu-46, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 6638, content: 百愚斯禪師語錄卷第十八, id: KR6q0498_J_018-juan-end, juan_n: 018, jhead: 百愚斯禪師語錄卷第十八}
 metadata:
   title: 百愚禪師語錄
@@ -63,4 +63,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB359.xml
     old_id: J36nB359
-hash: sha256:bf236cef0b6d2edcffd452cd2c49ec0fb71ad2ed9e20a62704d7195426994977
+hash: sha256:6b00ae1e09a244bbb479301879b67de4c6d3769a5e548f3cfda5eeafd7c363d9

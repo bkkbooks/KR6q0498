@@ -8,7 +8,7 @@ body:
   hash: sha256:2142057c98599c6250e29ae507b030466485a6337f50c672bbe5f881af0f7cd3
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 百愚斯禪師語錄卷第五, id: KR6q0498_J_005-juan-start, juan_n: '005', jhead: 百愚斯禪師語錄卷第五}
-  - {type: 其他, offset: 26, content: 載住青龍隆福禪寺語錄一, id: KR6q0498_J_005-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 26, content: 載住青龍隆福禪寺語錄一, id: KR6q0498_J_005-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 7487, content: 百愚斯禪師語錄卷第五, id: KR6q0498_J_005-juan-end, juan_n: '005', jhead: 百愚斯禪師語錄卷第五}
 metadata:
   title: 百愚禪師語錄
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB359.xml
     old_id: J36nB359
-hash: sha256:3033b47b742b13d2f74396b5fdc57ab39d1efc993ca90d85a5a418dc0fd82506
+hash: sha256:021cd30c50fb27a55dc425dd1b329d30402eccb3347a52f5f85029bd8cd351b8

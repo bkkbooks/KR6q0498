@@ -8,54 +8,54 @@ body:
   hash: sha256:bf96107daf36b27c2241dce5ca5a7d5dabaf88c8f599e27a491db10031afba83
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 百愚斯禪師語錄卷第十九, id: KR6q0498_J_019-juan-start, juan_n: 019, jhead: 百愚斯禪師語錄卷第十九}
-  - {type: 其他, offset: 26, content: 書復, id: KR6q0498_J_019-mulu-1, level: '1'}
-  - {type: 其他, offset: 28, content: 復汝允肅總戎, id: KR6q0498_J_019-mulu-2, level: '2'}
-  - {type: 其他, offset: 156, content: 復趙完之御史, id: KR6q0498_J_019-mulu-3, level: '2'}
-  - {type: 其他, offset: 272, content: 復方坦菴學士, id: KR6q0498_J_019-mulu-4, level: '2'}
-  - {type: 其他, offset: 354, content: 與楊靜山太史, id: KR6q0498_J_019-mulu-5, level: '2'}
-  - {type: 其他, offset: 483, content: 與青龍兩序, id: KR6q0498_J_019-mulu-6, level: '2'}
-  - {type: 其他, offset: 652, content: 與青溪眾檀護, id: KR6q0498_J_019-mulu-7, level: '2'}
-  - {type: 其他, offset: 740, content: 與青龍寒松操長老, id: KR6q0498_J_019-mulu-8, level: '2'}
-  - {type: 其他, offset: 1452, content: 與青龍眾護法, id: KR6q0498_J_019-mulu-9, level: '2'}
-  - {type: 其他, offset: 1653, content: 與汝允肅總戎, id: KR6q0498_J_019-mulu-10, level: '2'}
-  - {type: 其他, offset: 1871, content: 與大休禪人, id: KR6q0498_J_019-mulu-11, level: '2'}
-  - {type: 其他, offset: 2052, content: 復吳淞沈鎮臺, id: KR6q0498_J_019-mulu-12, level: '2'}
-  - {type: 其他, offset: 2170, content: 辭太平菴監院, id: KR6q0498_J_019-mulu-13, level: '2'}
-  - {type: 其他, offset: 2246, content: 復越州眾護法, id: KR6q0498_J_019-mulu-14, level: '2'}
-  - {type: 其他, offset: 2354, content: 雜著, id: KR6q0498_J_019-mulu-15, level: '1'}
-  - {type: 其他, offset: 2356, content: 一花現瑞賦, id: KR6q0498_J_019-mulu-16, level: '2'}
-  - {type: 其他, offset: 3350, content: 募造佛像疏, id: KR6q0498_J_019-mulu-17, level: '2'}
-  - {type: 其他, offset: 3529, content: 募禮大悲懺, id: KR6q0498_J_019-mulu-18, level: '2'}
-  - {type: 其他, offset: 3702, content: 化知浴, id: KR6q0498_J_019-mulu-19, level: '2'}
-  - {type: 其他, offset: 3877, content: 環翠菴募修造, id: KR6q0498_J_019-mulu-20, level: '2'}
-  - {type: 其他, offset: 4007, content: 募建靜室小引, id: KR6q0498_J_019-mulu-21, level: '2'}
-  - {type: 其他, offset: 4153, content: 化知殿, id: KR6q0498_J_019-mulu-22, level: '2'}
-  - {type: 其他, offset: 4286, content: 化知浴, id: KR6q0498_J_019-mulu-23, level: '2'}
-  - {type: 其他, offset: 4414, content: 化禪帳, id: KR6q0498_J_019-mulu-24, level: '2'}
-  - {type: 其他, offset: 4547, content: 化施茶, id: KR6q0498_J_019-mulu-25, level: '2'}
-  - {type: 其他, offset: 4620, content: 化齋僧田, id: KR6q0498_J_019-mulu-26, level: '2'}
-  - {type: 其他, offset: 4714, content: 化修大殿, id: KR6q0498_J_019-mulu-27, level: '2'}
-  - {type: 其他, offset: 4965, content: 化知浴, id: KR6q0498_J_019-mulu-28, level: '2'}
-  - {type: 其他, offset: 5095, content: 化重建隆福寺木料, id: KR6q0498_J_019-mulu-29, level: '2'}
-  - {type: 其他, offset: 5361, content: 化造安閒堂並藥石, id: KR6q0498_J_019-mulu-30, level: '2'}
-  - {type: 其他, offset: 5508, content: 化大殿, id: KR6q0498_J_019-mulu-31, level: '2'}
-  - {type: 其他, offset: 5599, content: 化麥, id: KR6q0498_J_019-mulu-32, level: '2'}
-  - {type: 其他, offset: 5685, content: 化修月塘寺偈, id: KR6q0498_J_019-mulu-33, level: '2'}
-  - {type: 其他, offset: 5771, content: 化結制齋, id: KR6q0498_J_019-mulu-34, level: '2'}
-  - {type: 其他, offset: 5805, content: 化禪帳, id: KR6q0498_J_019-mulu-35, level: '2'}
-  - {type: 其他, offset: 5848, content: 化大殿, id: KR6q0498_J_019-mulu-36, level: '2'}
-  - {type: 其他, offset: 5879, content: 化裝佛, id: KR6q0498_J_019-mulu-37, level: '2'}
-  - {type: 其他, offset: 5910, content: 化米, id: KR6q0498_J_019-mulu-38, level: '2'}
-  - {type: 其他, offset: 5968, content: 化茶, id: KR6q0498_J_019-mulu-39, level: '2'}
-  - {type: 其他, offset: 5998, content: 化薑, id: KR6q0498_J_019-mulu-40, level: '2'}
-  - {type: 其他, offset: 6028, content: 化蘿蔔, id: KR6q0498_J_019-mulu-41, level: '2'}
-  - {type: 其他, offset: 6059, content: 化衣單, id: KR6q0498_J_019-mulu-42, level: '2'}
-  - {type: 其他, offset: 6090, content: 化碗, id: KR6q0498_J_019-mulu-43, level: '2'}
-  - {type: 其他, offset: 6129, content: 化知浴, id: KR6q0498_J_019-mulu-44, level: '2'}
-  - {type: 其他, offset: 6160, content: 化禮大悲懺, id: KR6q0498_J_019-mulu-45, level: '2'}
-  - {type: 其他, offset: 6221, content: 齋單引, id: KR6q0498_J_019-mulu-46, level: '2'}
-  - {type: 其他, offset: 6286, content: 職事單引, id: KR6q0498_J_019-mulu-47, level: '2'}
-  - {type: 其他, offset: 6396, content: 退弁山囑託兩序略規, id: KR6q0498_J_019-mulu-48, level: '2'}
+  - {type: 'cbeta:mulu', offset: 26, content: 書復, id: KR6q0498_J_019-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 28, content: 復汝允肅總戎, id: KR6q0498_J_019-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 156, content: 復趙完之御史, id: KR6q0498_J_019-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 272, content: 復方坦菴學士, id: KR6q0498_J_019-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 354, content: 與楊靜山太史, id: KR6q0498_J_019-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 483, content: 與青龍兩序, id: KR6q0498_J_019-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 652, content: 與青溪眾檀護, id: KR6q0498_J_019-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 740, content: 與青龍寒松操長老, id: KR6q0498_J_019-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1452, content: 與青龍眾護法, id: KR6q0498_J_019-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1653, content: 與汝允肅總戎, id: KR6q0498_J_019-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1871, content: 與大休禪人, id: KR6q0498_J_019-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2052, content: 復吳淞沈鎮臺, id: KR6q0498_J_019-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2170, content: 辭太平菴監院, id: KR6q0498_J_019-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2246, content: 復越州眾護法, id: KR6q0498_J_019-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2354, content: 雜著, id: KR6q0498_J_019-mulu-15, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2356, content: 一花現瑞賦, id: KR6q0498_J_019-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3350, content: 募造佛像疏, id: KR6q0498_J_019-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3529, content: 募禮大悲懺, id: KR6q0498_J_019-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3702, content: 化知浴, id: KR6q0498_J_019-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3877, content: 環翠菴募修造, id: KR6q0498_J_019-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4007, content: 募建靜室小引, id: KR6q0498_J_019-mulu-21, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4153, content: 化知殿, id: KR6q0498_J_019-mulu-22, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4286, content: 化知浴, id: KR6q0498_J_019-mulu-23, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4414, content: 化禪帳, id: KR6q0498_J_019-mulu-24, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4547, content: 化施茶, id: KR6q0498_J_019-mulu-25, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4620, content: 化齋僧田, id: KR6q0498_J_019-mulu-26, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4714, content: 化修大殿, id: KR6q0498_J_019-mulu-27, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4965, content: 化知浴, id: KR6q0498_J_019-mulu-28, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5095, content: 化重建隆福寺木料, id: KR6q0498_J_019-mulu-29, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5361, content: 化造安閒堂並藥石, id: KR6q0498_J_019-mulu-30, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5508, content: 化大殿, id: KR6q0498_J_019-mulu-31, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5599, content: 化麥, id: KR6q0498_J_019-mulu-32, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5685, content: 化修月塘寺偈, id: KR6q0498_J_019-mulu-33, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5771, content: 化結制齋, id: KR6q0498_J_019-mulu-34, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5805, content: 化禪帳, id: KR6q0498_J_019-mulu-35, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5848, content: 化大殿, id: KR6q0498_J_019-mulu-36, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5879, content: 化裝佛, id: KR6q0498_J_019-mulu-37, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5910, content: 化米, id: KR6q0498_J_019-mulu-38, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5968, content: 化茶, id: KR6q0498_J_019-mulu-39, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5998, content: 化薑, id: KR6q0498_J_019-mulu-40, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6028, content: 化蘿蔔, id: KR6q0498_J_019-mulu-41, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6059, content: 化衣單, id: KR6q0498_J_019-mulu-42, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6090, content: 化碗, id: KR6q0498_J_019-mulu-43, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6129, content: 化知浴, id: KR6q0498_J_019-mulu-44, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6160, content: 化禮大悲懺, id: KR6q0498_J_019-mulu-45, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6221, content: 齋單引, id: KR6q0498_J_019-mulu-46, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6286, content: 職事單引, id: KR6q0498_J_019-mulu-47, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6396, content: 退弁山囑託兩序略規, id: KR6q0498_J_019-mulu-48, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 6647, content: 百愚斯禪師語錄卷第十九, id: KR6q0498_J_019-juan-end, juan_n: 019, jhead: 百愚斯禪師語錄卷第十九}
 metadata:
   title: 百愚禪師語錄
@@ -65,4 +65,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB359.xml
     old_id: J36nB359
-hash: sha256:da4808f6711f70270aa0a4bed9ba3a7d1810cdf2b843ebae9162da029f961aea
+hash: sha256:4ec65d9f5d3f06362eefe66edefb0969b9c07986507764a18bc8c3bfffeb9317

@@ -8,8 +8,8 @@ body:
   hash: sha256:89e47856e9c49cf93991f25e927f088786100c8403479e6bfb04374423d1091c
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 百愚斯禪師語錄卷第十五, id: KR6q0498_J_015-juan-start, juan_n: '015', jhead: 百愚斯禪師語錄卷第十五}
-  - {type: 其他, offset: 26, content: 普說, id: KR6q0498_J_015-mulu-1, level: '1'}
-  - {type: 其他, offset: 5528, content: 拈古, id: KR6q0498_J_015-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 26, content: 普說, id: KR6q0498_J_015-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5528, content: 拈古, id: KR6q0498_J_015-mulu-2, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 7694, content: 百愚斯禪師語錄卷第十五, id: KR6q0498_J_015-juan-end, juan_n: '015', jhead: 百愚斯禪師語錄卷第十五}
 metadata:
   title: 百愚禪師語錄
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB359.xml
     old_id: J36nB359
-hash: sha256:2d2c20ae0e578c01624f2f2083d863cd58d46d7d894a9986baa8840c71dd524e
+hash: sha256:da4284c97ba55f1ab20ad9fad0dbb917b1b7efb511bf70ec2e5bc95e290054ac

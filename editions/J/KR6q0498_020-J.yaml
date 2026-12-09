@@ -8,11 +8,11 @@ body:
   hash: sha256:0bcae5e18ce2871554203fb11155bd7d5d7dbe048efa31a244b0ec4e117525a2
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 百愚斯禪師語錄卷第二十, id: KR6q0498_J_020-juan-start, juan_n: '020', jhead: 百愚斯禪師語錄卷第二十}
-  - {type: 其他, offset: 26, content: 佛事, id: KR6q0498_J_020-mulu-1, level: '1'}
-  - {type: 其他, offset: 5700, content: 塔銘, id: KR6q0498_J_020-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 26, content: 佛事, id: KR6q0498_J_020-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5700, content: 塔銘, id: KR6q0498_J_020-mulu-2, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 7260, content: 百愚斯禪師語錄卷第二十, id: KR6q0498_J_020-juan-end, juan_n: '020', jhead: 百愚斯禪師語錄卷第二十}
-  - {type: 附文, offset: 7260, content: 蔓堂集, id: KR6q0498_J_020-mulu-3, level: '1'}
-  - {type: 附文, offset: 7260, content: 序, id: KR6q0498_J_020-mulu-4, level: '2'}
+  - {type: 'cbeta:mulu', offset: 7260, content: 蔓堂集, id: KR6q0498_J_020-mulu-3, level: '1', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 7260, content: 序, id: KR6q0498_J_020-mulu-4, level: '2', mulu_type: 附文}
 metadata:
   title: 百愚禪師語錄
   edition:
@@ -21,4 +21,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB359.xml
     old_id: J36nB359
-hash: sha256:365c6cdd5b4d0db1ba8ee4b2e7d7afea744065f6a88e28502ade21138b08f825
+hash: sha256:196dc155a233c958ed14f255a48df40e8b15c199b480130e4b472a1e151ad651

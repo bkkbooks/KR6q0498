@@ -8,90 +8,90 @@ body:
   hash: sha256:63a74044c9dab5a062f8b4fc235e7a7565dfa276752a4b1092e80a0260f4fb51
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 百愚斯禪師蔓堂集卷第三, id: KR6q0498_J_20w-3-juan-start, juan_n: 20w-3, jhead: 百愚斯禪師蔓堂集卷第三}
-  - {type: 附文, offset: 15, content: 七言律詩, id: KR6q0498_J_20w-3-mulu-1, level: '2'}
-  - {type: 附文, offset: 19, content: 冬日村居即事用古韻, id: KR6q0498_J_20w-3-mulu-2, level: '3'}
-  - {type: 附文, offset: 258, content: 幽居, id: KR6q0498_J_20w-3-mulu-3, level: '3'}
-  - {type: 附文, offset: 316, content: 留別居士, id: KR6q0498_J_20w-3-mulu-4, level: '3'}
-  - {type: 附文, offset: 376, content: 雨後散步, id: KR6q0498_J_20w-3-mulu-5, level: '3'}
-  - {type: 附文, offset: 435, content: 寓法界寺, id: KR6q0498_J_20w-3-mulu-6, level: '3'}
-  - {type: 附文, offset: 495, content: 述懷, id: KR6q0498_J_20w-3-mulu-7, level: '3'}
-  - {type: 附文, offset: 553, content: 春霧, id: KR6q0498_J_20w-3-mulu-8, level: '3'}
-  - {type: 附文, offset: 611, content: 九日值雨, id: KR6q0498_J_20w-3-mulu-9, level: '3'}
-  - {type: 附文, offset: 671, content: 遣懷, id: KR6q0498_J_20w-3-mulu-10, level: '3'}
-  - {type: 附文, offset: 729, content: 初秋即景, id: KR6q0498_J_20w-3-mulu-11, level: '3'}
-  - {type: 附文, offset: 789, content: 秋夜同浹水大師話別, id: KR6q0498_J_20w-3-mulu-12, level: '3'}
-  - {type: 附文, offset: 854, content: 賦得漠漠水田飛白鷺, id: KR6q0498_J_20w-3-mulu-13, level: '3'}
-  - {type: 附文, offset: 919, content: 春日送拙菴朴侍者之徐州省親, id: KR6q0498_J_20w-3-mulu-14, level: '3'}
-  - {type: 附文, offset: 988, content: 舟中限韻, id: KR6q0498_J_20w-3-mulu-15, level: '3'}
-  - {type: 附文, offset: 1048, content: 夏日得談字, id: KR6q0498_J_20w-3-mulu-16, level: '3'}
-  - {type: 附文, offset: 1109, content: 詠珠簾水, id: KR6q0498_J_20w-3-mulu-17, level: '3'}
-  - {type: 附文, offset: 1169, content: 閱百丈石澗和尚偃草遺稿有感, id: KR6q0498_J_20w-3-mulu-18, level: '3'}
-  - {type: 附文, offset: 1238, content: 次一唯姚居士重遊怪石塢韻, id: KR6q0498_J_20w-3-mulu-19, level: '3'}
-  - {type: 附文, offset: 1306, content: 秋詠, id: KR6q0498_J_20w-3-mulu-20, level: '3'}
-  - {type: 附文, offset: 1770, content: 古寺春回, id: KR6q0498_J_20w-3-mulu-21, level: '3'}
-  - {type: 附文, offset: 1830, content: 浮圖秋月, id: KR6q0498_J_20w-3-mulu-22, level: '3'}
-  - {type: 附文, offset: 1890, content: 竹院晚涼, id: KR6q0498_J_20w-3-mulu-23, level: '3'}
-  - {type: 附文, offset: 1950, content: 平田煙雨, id: KR6q0498_J_20w-3-mulu-24, level: '3'}
-  - {type: 附文, offset: 2010, content: 橋畔僧歸, id: KR6q0498_J_20w-3-mulu-25, level: '3'}
-  - {type: 附文, offset: 2069, content: 松林雪霽, id: KR6q0498_J_20w-3-mulu-26, level: '3'}
-  - {type: 附文, offset: 2129, content: 靜夜聞鍾, id: KR6q0498_J_20w-3-mulu-27, level: '3'}
-  - {type: 附文, offset: 2189, content: 龍江夕照, id: KR6q0498_J_20w-3-mulu-28, level: '3'}
-  - {type: 附文, offset: 2249, content: 水塢樵風, id: KR6q0498_J_20w-3-mulu-29, level: '3'}
-  - {type: 附文, offset: 2309, content: 遊西湖, id: KR6q0498_J_20w-3-mulu-30, level: '3'}
-  - {type: 附文, offset: 2368, content: 秋日偶成, id: KR6q0498_J_20w-3-mulu-31, level: '3'}
-  - {type: 附文, offset: 2428, content: 秋日泛湖, id: KR6q0498_J_20w-3-mulu-32, level: '3'}
-  - {type: 附文, offset: 2488, content: 中秋後二日舟次即景, id: KR6q0498_J_20w-3-mulu-33, level: '3'}
-  - {type: 附文, offset: 2553, content: 次寒松首座清明值雨韻, id: KR6q0498_J_20w-3-mulu-34, level: '3'}
-  - {type: 附文, offset: 2619, content: 春日同靜公拙菴諸子遊平山堂, id: KR6q0498_J_20w-3-mulu-35, level: '3'}
-  - {type: 附文, offset: 2688, content: 和寒松首座詠斷端硯韻, id: KR6q0498_J_20w-3-mulu-36, level: '3'}
-  - {type: 附文, offset: 2754, content: 雨中遣興, id: KR6q0498_J_20w-3-mulu-37, level: '3'}
-  - {type: 附文, offset: 2814, content: 焦山晚眺, id: KR6q0498_J_20w-3-mulu-38, level: '3'}
-  - {type: 附文, offset: 2874, content: 紅葉, id: KR6q0498_J_20w-3-mulu-39, level: '3'}
-  - {type: 附文, offset: 2932, content: 初夏遊婁東王氏園, id: KR6q0498_J_20w-3-mulu-40, level: '3'}
-  - {type: 附文, offset: 2995, content: 望海, id: KR6q0498_J_20w-3-mulu-41, level: '3'}
-  - {type: 附文, offset: 3053, content: 題市隱圖, id: KR6q0498_J_20w-3-mulu-42, level: '3'}
-  - {type: 附文, offset: 3113, content: 再遊銕壁居, id: KR6q0498_J_20w-3-mulu-43, level: '3'}
-  - {type: 附文, offset: 3363, content: 不流泉, id: KR6q0498_J_20w-3-mulu-44, level: '3'}
-  - {type: 附文, offset: 3614, content: 宿五洩寺有感, id: KR6q0498_J_20w-3-mulu-45, level: '3'}
-  - {type: 附文, offset: 3676, content: 秋草吟, id: KR6q0498_J_20w-3-mulu-46, level: '3'}
-  - {type: 附文, offset: 3793, content: 遊東山, id: KR6q0498_J_20w-3-mulu-47, level: '3'}
-  - {type: 附文, offset: 3852, content: 夜坐遠明上人房, id: KR6q0498_J_20w-3-mulu-48, level: '3'}
-  - {type: 附文, offset: 3914, content: 己亥元旦豎方丈, id: KR6q0498_J_20w-3-mulu-49, level: '3'}
-  - {type: 附文, offset: 3977, content: 遊古吳興何山廢寺有感, id: KR6q0498_J_20w-3-mulu-50, level: '3'}
-  - {type: 附文, offset: 4043, content: 登霞霧山禮石屋祖師塔, id: KR6q0498_J_20w-3-mulu-51, level: '3'}
-  - {type: 附文, offset: 4109, content: 同元潔和尚遊怪石塢分韻得山字, id: KR6q0498_J_20w-3-mulu-52, level: '3'}
-  - {type: 附文, offset: 4179, content: 十僧詠, id: KR6q0498_J_20w-3-mulu-53, level: '3'}
-  - {type: 附文, offset: 4182, content: 山僧, id: KR6q0498_J_20w-3-mulu-54, level: '4'}
-  - {type: 附文, offset: 4240, content: 禪僧, id: KR6q0498_J_20w-3-mulu-55, level: '4'}
-  - {type: 附文, offset: 4298, content: 講僧, id: KR6q0498_J_20w-3-mulu-56, level: '4'}
-  - {type: 附文, offset: 4356, content: 詩僧, id: KR6q0498_J_20w-3-mulu-57, level: '4'}
-  - {type: 附文, offset: 4414, content: 老僧, id: KR6q0498_J_20w-3-mulu-58, level: '4'}
-  - {type: 附文, offset: 4472, content: 病僧, id: KR6q0498_J_20w-3-mulu-59, level: '4'}
-  - {type: 附文, offset: 4526, content: 孤僧, id: KR6q0498_J_20w-3-mulu-60, level: '4'}
-  - {type: 附文, offset: 4584, content: 遊僧, id: KR6q0498_J_20w-3-mulu-61, level: '4'}
-  - {type: 附文, offset: 4642, content: 貧僧, id: KR6q0498_J_20w-3-mulu-62, level: '4'}
-  - {type: 附文, offset: 4700, content: 懶僧, id: KR6q0498_J_20w-3-mulu-63, level: '4'}
-  - {type: 附文, offset: 4758, content: 初春, id: KR6q0498_J_20w-3-mulu-64, level: '3'}
-  - {type: 附文, offset: 4816, content: 秋日病中遣懷, id: KR6q0498_J_20w-3-mulu-65, level: '3'}
-  - {type: 附文, offset: 4878, content: 詠舟室, id: KR6q0498_J_20w-3-mulu-66, level: '3'}
-  - {type: 附文, offset: 4995, content: 春日漫興, id: KR6q0498_J_20w-3-mulu-67, level: '3'}
-  - {type: 附文, offset: 5055, content: 春日登雲間大觀樓, id: KR6q0498_J_20w-3-mulu-68, level: '3'}
-  - {type: 附文, offset: 5119, content: 再過古疁化城菴, id: KR6q0498_J_20w-3-mulu-69, level: '3'}
-  - {type: 附文, offset: 5182, content: 賦得隨意嶺頭雲, id: KR6q0498_J_20w-3-mulu-70, level: '3'}
-  - {type: 附文, offset: 5245, content: 善權洞, id: KR6q0498_J_20w-3-mulu-71, level: '3'}
-  - {type: 附文, offset: 5304, content: 詠善權寺有感, id: KR6q0498_J_20w-3-mulu-72, level: '3'}
-  - {type: 附文, offset: 5366, content: 新秋, id: KR6q0498_J_20w-3-mulu-73, level: '3'}
-  - {type: 附文, offset: 5424, content: 中秋賞月, id: KR6q0498_J_20w-3-mulu-74, level: '3'}
-  - {type: 附文, offset: 5484, content: 閒步, id: KR6q0498_J_20w-3-mulu-75, level: '3'}
-  - {type: 附文, offset: 5542, content: 九日登離墨峰頂, id: KR6q0498_J_20w-3-mulu-76, level: '3'}
-  - {type: 附文, offset: 5663, content: 詠醉松, id: KR6q0498_J_20w-3-mulu-77, level: '3'}
-  - {type: 附文, offset: 5722, content: 春日詠雪, id: KR6q0498_J_20w-3-mulu-78, level: '3'}
-  - {type: 附文, offset: 5782, content: 登樓, id: KR6q0498_J_20w-3-mulu-79, level: '3'}
-  - {type: 附文, offset: 5840, content: 芟草次拙菴朴侍者韻, id: KR6q0498_J_20w-3-mulu-80, level: '3'}
-  - {type: 附文, offset: 5905, content: 遊金山, id: KR6q0498_J_20w-3-mulu-81, level: '3'}
-  - {type: 附文, offset: 5964, content: 五言排律, id: KR6q0498_J_20w-3-mulu-82, level: '2'}
-  - {type: 附文, offset: 5968, content: 暮秋積雨, id: KR6q0498_J_20w-3-mulu-83, level: '3'}
-  - {type: 附文, offset: 6092, content: 詠維揚善慶禪院, id: KR6q0498_J_20w-3-mulu-84, level: '3'}
+  - {type: 'cbeta:mulu', offset: 15, content: 七言律詩, id: KR6q0498_J_20w-3-mulu-1, level: '2', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 19, content: 冬日村居即事用古韻, id: KR6q0498_J_20w-3-mulu-2, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 258, content: 幽居, id: KR6q0498_J_20w-3-mulu-3, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 316, content: 留別居士, id: KR6q0498_J_20w-3-mulu-4, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 376, content: 雨後散步, id: KR6q0498_J_20w-3-mulu-5, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 435, content: 寓法界寺, id: KR6q0498_J_20w-3-mulu-6, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 495, content: 述懷, id: KR6q0498_J_20w-3-mulu-7, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 553, content: 春霧, id: KR6q0498_J_20w-3-mulu-8, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 611, content: 九日值雨, id: KR6q0498_J_20w-3-mulu-9, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 671, content: 遣懷, id: KR6q0498_J_20w-3-mulu-10, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 729, content: 初秋即景, id: KR6q0498_J_20w-3-mulu-11, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 789, content: 秋夜同浹水大師話別, id: KR6q0498_J_20w-3-mulu-12, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 854, content: 賦得漠漠水田飛白鷺, id: KR6q0498_J_20w-3-mulu-13, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 919, content: 春日送拙菴朴侍者之徐州省親, id: KR6q0498_J_20w-3-mulu-14, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 988, content: 舟中限韻, id: KR6q0498_J_20w-3-mulu-15, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 1048, content: 夏日得談字, id: KR6q0498_J_20w-3-mulu-16, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 1109, content: 詠珠簾水, id: KR6q0498_J_20w-3-mulu-17, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 1169, content: 閱百丈石澗和尚偃草遺稿有感, id: KR6q0498_J_20w-3-mulu-18, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 1238, content: 次一唯姚居士重遊怪石塢韻, id: KR6q0498_J_20w-3-mulu-19, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 1306, content: 秋詠, id: KR6q0498_J_20w-3-mulu-20, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 1770, content: 古寺春回, id: KR6q0498_J_20w-3-mulu-21, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 1830, content: 浮圖秋月, id: KR6q0498_J_20w-3-mulu-22, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 1890, content: 竹院晚涼, id: KR6q0498_J_20w-3-mulu-23, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 1950, content: 平田煙雨, id: KR6q0498_J_20w-3-mulu-24, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2010, content: 橋畔僧歸, id: KR6q0498_J_20w-3-mulu-25, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2069, content: 松林雪霽, id: KR6q0498_J_20w-3-mulu-26, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2129, content: 靜夜聞鍾, id: KR6q0498_J_20w-3-mulu-27, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2189, content: 龍江夕照, id: KR6q0498_J_20w-3-mulu-28, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2249, content: 水塢樵風, id: KR6q0498_J_20w-3-mulu-29, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2309, content: 遊西湖, id: KR6q0498_J_20w-3-mulu-30, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2368, content: 秋日偶成, id: KR6q0498_J_20w-3-mulu-31, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2428, content: 秋日泛湖, id: KR6q0498_J_20w-3-mulu-32, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2488, content: 中秋後二日舟次即景, id: KR6q0498_J_20w-3-mulu-33, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2553, content: 次寒松首座清明值雨韻, id: KR6q0498_J_20w-3-mulu-34, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2619, content: 春日同靜公拙菴諸子遊平山堂, id: KR6q0498_J_20w-3-mulu-35, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2688, content: 和寒松首座詠斷端硯韻, id: KR6q0498_J_20w-3-mulu-36, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2754, content: 雨中遣興, id: KR6q0498_J_20w-3-mulu-37, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2814, content: 焦山晚眺, id: KR6q0498_J_20w-3-mulu-38, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2874, content: 紅葉, id: KR6q0498_J_20w-3-mulu-39, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2932, content: 初夏遊婁東王氏園, id: KR6q0498_J_20w-3-mulu-40, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2995, content: 望海, id: KR6q0498_J_20w-3-mulu-41, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3053, content: 題市隱圖, id: KR6q0498_J_20w-3-mulu-42, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3113, content: 再遊銕壁居, id: KR6q0498_J_20w-3-mulu-43, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3363, content: 不流泉, id: KR6q0498_J_20w-3-mulu-44, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3614, content: 宿五洩寺有感, id: KR6q0498_J_20w-3-mulu-45, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3676, content: 秋草吟, id: KR6q0498_J_20w-3-mulu-46, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3793, content: 遊東山, id: KR6q0498_J_20w-3-mulu-47, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3852, content: 夜坐遠明上人房, id: KR6q0498_J_20w-3-mulu-48, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3914, content: 己亥元旦豎方丈, id: KR6q0498_J_20w-3-mulu-49, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3977, content: 遊古吳興何山廢寺有感, id: KR6q0498_J_20w-3-mulu-50, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4043, content: 登霞霧山禮石屋祖師塔, id: KR6q0498_J_20w-3-mulu-51, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4109, content: 同元潔和尚遊怪石塢分韻得山字, id: KR6q0498_J_20w-3-mulu-52, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4179, content: 十僧詠, id: KR6q0498_J_20w-3-mulu-53, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4182, content: 山僧, id: KR6q0498_J_20w-3-mulu-54, level: '4', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4240, content: 禪僧, id: KR6q0498_J_20w-3-mulu-55, level: '4', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4298, content: 講僧, id: KR6q0498_J_20w-3-mulu-56, level: '4', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4356, content: 詩僧, id: KR6q0498_J_20w-3-mulu-57, level: '4', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4414, content: 老僧, id: KR6q0498_J_20w-3-mulu-58, level: '4', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4472, content: 病僧, id: KR6q0498_J_20w-3-mulu-59, level: '4', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4526, content: 孤僧, id: KR6q0498_J_20w-3-mulu-60, level: '4', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4584, content: 遊僧, id: KR6q0498_J_20w-3-mulu-61, level: '4', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4642, content: 貧僧, id: KR6q0498_J_20w-3-mulu-62, level: '4', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4700, content: 懶僧, id: KR6q0498_J_20w-3-mulu-63, level: '4', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4758, content: 初春, id: KR6q0498_J_20w-3-mulu-64, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4816, content: 秋日病中遣懷, id: KR6q0498_J_20w-3-mulu-65, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4878, content: 詠舟室, id: KR6q0498_J_20w-3-mulu-66, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4995, content: 春日漫興, id: KR6q0498_J_20w-3-mulu-67, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 5055, content: 春日登雲間大觀樓, id: KR6q0498_J_20w-3-mulu-68, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 5119, content: 再過古疁化城菴, id: KR6q0498_J_20w-3-mulu-69, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 5182, content: 賦得隨意嶺頭雲, id: KR6q0498_J_20w-3-mulu-70, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 5245, content: 善權洞, id: KR6q0498_J_20w-3-mulu-71, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 5304, content: 詠善權寺有感, id: KR6q0498_J_20w-3-mulu-72, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 5366, content: 新秋, id: KR6q0498_J_20w-3-mulu-73, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 5424, content: 中秋賞月, id: KR6q0498_J_20w-3-mulu-74, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 5484, content: 閒步, id: KR6q0498_J_20w-3-mulu-75, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 5542, content: 九日登離墨峰頂, id: KR6q0498_J_20w-3-mulu-76, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 5663, content: 詠醉松, id: KR6q0498_J_20w-3-mulu-77, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 5722, content: 春日詠雪, id: KR6q0498_J_20w-3-mulu-78, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 5782, content: 登樓, id: KR6q0498_J_20w-3-mulu-79, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 5840, content: 芟草次拙菴朴侍者韻, id: KR6q0498_J_20w-3-mulu-80, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 5905, content: 遊金山, id: KR6q0498_J_20w-3-mulu-81, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 5964, content: 五言排律, id: KR6q0498_J_20w-3-mulu-82, level: '2', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 5968, content: 暮秋積雨, id: KR6q0498_J_20w-3-mulu-83, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 6092, content: 詠維揚善慶禪院, id: KR6q0498_J_20w-3-mulu-84, level: '3', mulu_type: 附文}
   - {type: 'cbeta:juan-end', offset: 6179, content: 蔓堂集卷第三終, id: KR6q0498_J_20w-3-juan-end, juan_n: 20w-3, jhead: 蔓堂集卷第三終}
 metadata:
   title: 百愚禪師語錄
@@ -101,4 +101,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB359.xml
     old_id: J36nB359
-hash: sha256:15d6ec4a20324c0f1a6d299ae462095198c214e9333449d9718bd0b266513d04
+hash: sha256:f9d1e0fd00cc196770b48a981c16c53817503afeb46bec4d2f7d3083fc235970

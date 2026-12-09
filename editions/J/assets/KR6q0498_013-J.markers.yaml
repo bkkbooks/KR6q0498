@@ -4,12 +4,11 @@ markers:
   front: []
   body:
   - {type: line-break, offset: 0, content: '', id: KR6q0498_J_013-0674c02, ed: J, 'n': 0674c02}
-  - {type: xml-element, offset: 0, content: '', id: KR6q0498_J_013-bkkxmlele1, name: byline, role: open, attrs: {'cb:type': editor}}
   - {type: line-break, offset: 12, content: '', id: KR6q0498_J_013-0674c03, ed: J, 'n': 0674c03}
   - {type: indent, offset: 12, content: 　, id: KR6q0498_J_013-bkkind1}
   - {type: indent, offset: 24, content: 　, id: KR6q0498_J_013-bkkind2}
-  - {type: xml-element, offset: 26, content: '', id: KR6q0498_J_013-bkkxmlele2, name: byline, role: close, attrs: {'cb:type': editor}}
   - {type: line-break, offset: 26, content: '', id: KR6q0498_J_013-0674c04, ed: J, 'n': 0674c04}
+  - {type: voice, offset: 26, id: h1, length: 2, name: head, source: xml, path: [1]}
   - {type: line-break, offset: 28, content: '', id: KR6q0498_J_013-0674c05, ed: J, 'n': 0674c05}
   - {type: xml-element, offset: 28, content: '', id: pJ36p0674c0501, name: p, role: open, attrs: {'xml:id': pJ36p0674c0501}}
   - {type: punctuation, offset: 35, content: ，, id: KR6q0498_J_013-bkkpn1}
@@ -362,6 +361,7 @@ markers:
   - {type: punctuation, offset: 1311, content: 、, id: KR6q0498_J_013-bkkpn268}
   - {type: line-break, offset: 1313, content: '', id: KR6q0498_J_013-0675b11, ed: J, 'n': 0675b11}
   - {type: punctuation, offset: 1315, content: ，, id: KR6q0498_J_013-bkkpn269}
+  - {type: variant, offset: 1320, length: 1, content: 本《嘉興藏》（日本駒澤大學藏又續藏第25套《百愚斯禪師語錄》第13卷第46a頁第1行）, 嘉興: 木}
   - {type: punctuation, offset: 1324, content: ，, id: KR6q0498_J_013-bkkpn270}
   - {type: punctuation, offset: 1332, content: ，, id: KR6q0498_J_013-bkkpn271}
   - {type: line-break, offset: 1333, content: '', id: KR6q0498_J_013-0675b12, ed: J, 'n': 0675b12}
@@ -930,6 +930,7 @@ markers:
   - {type: xml-element, offset: 3429, content: '', id: pJ36p0676b2301_end, name: p, role: close, attrs: {'xml:id': pJ36p0676b2301}}
   - {type: page-break, offset: 3429, content: '', id: KR6q0498_J_013-0676c, 'n': 0676c, ed: J, source_xml_id: J36.B359.0676c}
   - {type: line-break, offset: 3429, content: '', id: KR6q0498_J_013-0676c01, ed: J, 'n': 0676c01}
+  - {type: voice, offset: 3429, id: h2, length: 2, name: head, source: xml, path: [2]}
   - {type: line-break, offset: 3431, content: '', id: KR6q0498_J_013-0676c02, ed: J, 'n': 0676c02}
   - {type: xml-element, offset: 3431, content: '', id: pJ36p0676c0201, name: p, role: open, attrs: {'xml:id': pJ36p0676c0201}}
   - {type: punctuation, offset: 3442, content: ，, id: KR6q0498_J_013-bkkpn706}
@@ -2048,7 +2049,6 @@ markers:
   - {type: indent, offset: 7631, content: 　, id: KR6q0498_J_013-bkkind3}
   - {type: indent, offset: 7631, content: 　, id: KR6q0498_J_013-bkkind4}
   - {type: indent, offset: 7631, content: 　, id: KR6q0498_J_013-bkkind5}
-  - {type: xml-element, offset: 7631, content: '', id: KR6q0498_J_013-bkkxmlele3, name: note, role: open, attrs: {place: inline}}
   - {type: punctuation, offset: 7634, content: 、, id: KR6q0498_J_013-bkkpn1562}
   - {type: punctuation, offset: 7636, content: 、, id: KR6q0498_J_013-bkkpn1563}
   - {type: punctuation, offset: 7638, content: 、, id: KR6q0498_J_013-bkkpn1564}
@@ -2067,10 +2067,9 @@ markers:
   - {type: indent, offset: 7657, content: 　, id: KR6q0498_J_013-bkkind9}
   - {type: indent, offset: 7657, content: 　, id: KR6q0498_J_013-bkkind10}
   - {type: punctuation, offset: 7667, content: 。, id: KR6q0498_J_013-bkkpn1572}
-  - {type: xml-element, offset: 7667, content: '', id: KR6q0498_J_013-bkkxmlele4, name: note, role: close, attrs: {place: inline}}
   - {type: xml-element, offset: 7667, content: '', id: pJ36p0679a0801_end, name: p, role: close, attrs: {'cb:type': pre, 'xml:id': pJ36p0679a0801}}
   - {type: line-break, offset: 7667, content: '', id: KR6q0498_J_013-0679a11, ed: J, 'n': 0679a11}
   - {type: page-break, offset: 7667, content: '', id: KR6q0498_J_013-0679b, 'n': 0679b, ed: J, source_xml_id: J36.B359.0679b}
   - {type: line-break, offset: 7667, content: '', id: KR6q0498_J_013-0679b01, ed: J, 'n': 0679b01}
   back: []
-hash: sha256:e350f46e7d40871cf7ddccc53433d967cdd63521d6822469ce85edee125f1182
+hash: sha256:25dcf007e209aa962ad7e8e30652de84da848f62bda6313064f286b0ca30d435

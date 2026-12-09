@@ -8,7 +8,7 @@ body:
   hash: sha256:2b87e0b1433d2dcdaaf6017c156814cf5ea3d0cc0f54a9290b5ce1d96c431272
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 百愚斯禪師語錄卷第九, id: KR6q0498_J_009-juan-start, juan_n: 009, jhead: 百愚斯禪師語錄卷第九}
-  - {type: 其他, offset: 26, content: 住越州雲門顯聖寺語錄二, id: KR6q0498_J_009-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 26, content: 住越州雲門顯聖寺語錄二, id: KR6q0498_J_009-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 7513, content: 百愚斯禪師語錄卷第九, id: KR6q0498_J_009-juan-end, juan_n: 009, jhead: 百愚斯禪師語錄卷第九}
 metadata:
   title: 百愚禪師語錄
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB359.xml
     old_id: J36nB359
-hash: sha256:d7212c32ad90efca06fdb807f18775dc5e194aa3f096c00bb2f929dd1c7d5ba2
+hash: sha256:8962dd58f6f4a14e5c1634e4ad98c7321c936f5374aa6e47d5f3039f7f77396d

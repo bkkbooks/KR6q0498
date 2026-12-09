@@ -8,7 +8,7 @@ body:
   hash: sha256:da1ceab116dbabbeba4cb7e098938f9a677aaa8723815b3f846ed07c28c343bd
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 百愚斯禪師語錄卷第四, id: KR6q0498_J_004-juan-start, juan_n: '004', jhead: 百愚斯禪師語錄卷第四}
-  - {type: 其他, offset: 26, content: 住湖州弁山龍華寺語錄二, id: KR6q0498_J_004-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 26, content: 住湖州弁山龍華寺語錄二, id: KR6q0498_J_004-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 7431, content: 百愚斯禪師語錄卷第四, id: KR6q0498_J_004-juan-end, juan_n: '004', jhead: 百愚斯禪師語錄卷第四}
 metadata:
   title: 百愚禪師語錄
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB359.xml
     old_id: J36nB359
-hash: sha256:2373376a55c4a35f15b1f9f553f0d156c6f1a479b23067da99c938ab86473437
+hash: sha256:2523420fd8593715399b9aa000cb33e98149f6ff7f65b183b9c7c95845e88794

@@ -8,8 +8,8 @@ body:
   hash: sha256:5c5bba3a0aea02fc45d3463f3aabc739f23095a4f069ad7b0baed47cbc1b1b94
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 百愚斯禪師語錄卷第十七, id: KR6q0498_J_017-juan-start, juan_n: '017', jhead: 百愚斯禪師語錄卷第十七}
-  - {type: 其他, offset: 26, content: 源流頌, id: KR6q0498_J_017-mulu-1, level: '1'}
-  - {type: 其他, offset: 5722, content: 經旨頌, id: KR6q0498_J_017-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 26, content: 源流頌, id: KR6q0498_J_017-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5722, content: 經旨頌, id: KR6q0498_J_017-mulu-2, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 6920, content: 百愚斯禪師語錄卷第十七, id: KR6q0498_J_017-juan-end, juan_n: '017', jhead: 百愚斯禪師語錄卷第十七}
 metadata:
   title: 百愚禪師語錄
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB359.xml
     old_id: J36nB359
-hash: sha256:df66a987b7e9d754627346cc5b1dfe22d67e786d6749b91e83c4c25c73006872
+hash: sha256:8b2c0e1ee76a69279409795c163efa46dea2ff85b7ccd7288626c2d9b83f0b13

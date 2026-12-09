@@ -8,7 +8,7 @@ body:
   hash: sha256:849f7f57b168e9f5d9eacc101f46dbb9f4bdfeb2326631987f000b8542a8d279
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 百愚斯禪師語錄卷第三, id: KR6q0498_J_003-juan-start, juan_n: '003', jhead: 百愚斯禪師語錄卷第三}
-  - {type: 其他, offset: 26, content: 住湖州弁山龍華寺語錄一, id: KR6q0498_J_003-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 26, content: 住湖州弁山龍華寺語錄一, id: KR6q0498_J_003-mulu-1, level: '1', mulu_type: 其他}
 metadata:
   title: 百愚禪師語錄
   edition:
@@ -17,4 +17,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB359.xml
     old_id: J36nB359
-hash: sha256:259f055948187e9584be79776cb0289d47e27f7903fb6128c75d69b1dbe98723
+hash: sha256:f6cb41457a40a63982d2761068faf980574a89052cc58a05af77195287dad138

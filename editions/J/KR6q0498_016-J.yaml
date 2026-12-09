@@ -8,7 +8,7 @@ body:
   hash: sha256:63aa39543d650897a9b8462675b126e33aca3862aa5e99705ec7ff0974ae4cfc
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 百愚斯禪師語錄卷第十六, id: KR6q0498_J_016-juan-start, juan_n: '016', jhead: 百愚斯禪師語錄卷第十六}
-  - {type: 其他, offset: 26, content: 頌古, id: KR6q0498_J_016-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 26, content: 頌古, id: KR6q0498_J_016-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 5640, content: 百愚斯禪師語錄卷第十六, id: KR6q0498_J_016-juan-end, juan_n: '016', jhead: 百愚斯禪師語錄卷第十六}
 metadata:
   title: 百愚禪師語錄
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB359.xml
     old_id: J36nB359
-hash: sha256:e1d8688b544612065231200e178c1a52185b95441ee0fd0f240fa81b5db97a41
+hash: sha256:dc70e1cc36f4ce678a841b3a6142ac37a41086086784ed9df51b20601e490b6b

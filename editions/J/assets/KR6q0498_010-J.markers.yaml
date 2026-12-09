@@ -4,12 +4,11 @@ markers:
   front: []
   body:
   - {type: line-break, offset: 0, content: '', id: KR6q0498_J_010-0660c02, ed: J, 'n': 0660c02}
-  - {type: xml-element, offset: 0, content: '', id: KR6q0498_J_010-bkkxmlele1, name: byline, role: open, attrs: {'cb:type': editor}}
   - {type: line-break, offset: 12, content: '', id: KR6q0498_J_010-0660c03, ed: J, 'n': 0660c03}
   - {type: indent, offset: 12, content: 　, id: KR6q0498_J_010-bkkind1}
   - {type: indent, offset: 24, content: 　, id: KR6q0498_J_010-bkkind2}
-  - {type: xml-element, offset: 26, content: '', id: KR6q0498_J_010-bkkxmlele2, name: byline, role: close, attrs: {'cb:type': editor}}
   - {type: line-break, offset: 26, content: '', id: KR6q0498_J_010-0660c04, ed: J, 'n': 0660c04}
+  - {type: voice, offset: 26, id: h1, length: 10, name: head, source: xml, path: [1]}
   - {type: line-break, offset: 36, content: '', id: KR6q0498_J_010-0660c05, ed: J, 'n': 0660c05}
   - {type: xml-element, offset: 36, content: '', id: pJ36p0660c0501, name: p, role: open, attrs: {'xml:id': pJ36p0660c0501}}
   - {type: punctuation, offset: 41, content: ，, id: KR6q0498_J_010-bkkpn1}
@@ -2297,16 +2296,14 @@ markers:
   - {type: indent, offset: 7394, content: 　, id: KR6q0498_J_010-bkkind3}
   - {type: indent, offset: 7394, content: 　, id: KR6q0498_J_010-bkkind4}
   - {type: indent, offset: 7394, content: 　, id: KR6q0498_J_010-bkkind5}
-  - {type: xml-element, offset: 7394, content: '', id: KR6q0498_J_010-bkkxmlele3, name: note, role: open, attrs: {place: inline}}
   - {type: punctuation, offset: 7399, content: ，, id: KR6q0498_J_010-bkkpn1749}
   - {type: line-break, offset: 7403, content: '', id: KR6q0498_J_010-0665a09, ed: J, 'n': 0665a09}
   - {type: indent, offset: 7403, content: 　, id: KR6q0498_J_010-bkkind6}
   - {type: indent, offset: 7403, content: 　, id: KR6q0498_J_010-bkkind7}
   - {type: punctuation, offset: 7412, content: 。, id: KR6q0498_J_010-bkkpn1750}
-  - {type: xml-element, offset: 7412, content: '', id: KR6q0498_J_010-bkkxmlele4, name: note, role: close, attrs: {place: inline}}
   - {type: xml-element, offset: 7412, content: '', id: pJ36p0665a0801_end, name: p, role: close, attrs: {'cb:type': pre, 'xml:id': pJ36p0665a0801}}
   - {type: line-break, offset: 7412, content: '', id: KR6q0498_J_010-0665a10, ed: J, 'n': 0665a10}
   - {type: page-break, offset: 7412, content: '', id: KR6q0498_J_010-0665b, 'n': 0665b, ed: J, source_xml_id: J36.B359.0665b}
   - {type: line-break, offset: 7412, content: '', id: KR6q0498_J_010-0665b01, ed: J, 'n': 0665b01}
   back: []
-hash: sha256:28764e501963e2a1e08cfb596d78f10a74d84dc8670ff6b3e0b16fe7a5ac766b
+hash: sha256:c8fbf27347b5cff568d13e9450c306d6fc3ebc374d37adc68a722d2f66a1c39d

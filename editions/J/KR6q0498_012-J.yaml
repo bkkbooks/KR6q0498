@@ -8,7 +8,7 @@ body:
   hash: sha256:cb477218de0ac4e50caf9ef93d3d790d9a78f8ed23a1712bd9774f99a1e9b4b1
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 百愚斯禪師語錄卷第十二, id: KR6q0498_J_012-juan-start, juan_n: '012', jhead: 百愚斯禪師語錄卷第十二}
-  - {type: 其他, offset: 26, content: 住維揚江都善慶禪院語錄, id: KR6q0498_J_012-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 26, content: 住維揚江都善慶禪院語錄, id: KR6q0498_J_012-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 7576, content: 百愚斯禪師語錄卷第十二, id: KR6q0498_J_012-juan-end, juan_n: '012', jhead: 百愚斯禪師語錄卷第十二}
 metadata:
   title: 百愚禪師語錄
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB359.xml
     old_id: J36nB359
-hash: sha256:0516027e323f4603989e8d301f80f65ca681bcdffdb1a31234151bd3dcf1280a
+hash: sha256:1fcfb1b921429e1c65893379130f00a3b561c38618b91b69aa5f50d19bb78495

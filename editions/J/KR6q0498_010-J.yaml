@@ -8,7 +8,7 @@ body:
   hash: sha256:13dbe93dfa1031dbe13b79755eed75ec4a5c8bbc55751476f8d1c47926f6f5c2
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 百愚斯禪師語錄卷第十, id: KR6q0498_J_010-juan-start, juan_n: '010', jhead: 百愚斯禪師語錄卷第十}
-  - {type: 其他, offset: 26, content: 住皋亭山佛日禪寺語錄, id: KR6q0498_J_010-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 26, content: 住皋亭山佛日禪寺語錄, id: KR6q0498_J_010-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 7412, content: 百愚斯禪師語錄卷第十, id: KR6q0498_J_010-juan-end, juan_n: '010', jhead: 百愚斯禪師語錄卷第十}
 metadata:
   title: 百愚禪師語錄
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB359.xml
     old_id: J36nB359
-hash: sha256:378edd1db230a218a5ff2cadaa07b02c63212bb991e8155bfdb9c9aeddb81288
+hash: sha256:8278f52be0670100d5d2c4a1c6c62fb09f5a2bce801e1adc7d5f2d92cfb66fe3
